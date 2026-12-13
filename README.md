@@ -25,7 +25,7 @@ Versions:
 -Dmaven.pmd.plugin.version=3.29.0-SNAPSHOT
 ```
 
-PMD Branch is from https://github.com/adangel/pmd/pull/new/java/auxclasspath-improvements
+PMD Branch is from https://github.com/adangel/pmd/tree/java/auxclasspath-improvements
 
 **Test Matrix:**
 
